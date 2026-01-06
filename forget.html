@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forgot Password</title>
+</head>
+<body>
+  <style>
+  body {
+  font-family: Arial, sans-serif;
+  background: #a49494;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-box {
+  background: rgb(255, 255, 255);
+  padding: 30px;
+  border-radius: 50px;
+  width: 400px;
+  height:300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.tabs {
+  display: flex;
+  margin-bottom: 40px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #000;
+  color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  margin-bottom: 20px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.black-btn {
+  background: black;
+  color: rgb(251, 199, 199);
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#auth-wrapper{
+  background-color: rgb(161, 212, 236);
+}
+
+#verifysubmit{
+  background:rgba(92, 92, 106, 1);
+  padding: 8px;
+   color:white;
+    font-size:1rem;
+}
+</style>
+  <div class="auth-wrapper">
+    <div class="auth-box">
+      <form id="forgotForm" class="form active" novalidate>
+        <h2>Reset Your Password</h2>
+        <p>Enter your email address to receive a verification code.</p>
+        <input type="email" id="forgotEmail" placeholder="Email Address" required />
+        <button type="submit" id="verifysubmit">Send Verification Code</button>
+
+        <div id="verificationSection" style="display:none;">
+          <p>Enter the verification code sent to your email:</p>
+          <input type="text" id="verificationCode" placeholder="Verification Code" required />
+          <button type="button" id="verifyBtn">Verify</button>
+        </div>
+
+        <div id="resetSection" style="display:none;">
+          <p>Enter your new password:</p>
+          <input type="password" id="newPassword" placeholder="New Password" required />
+          <button type="button" id="resetBtn">Reset Password</button>
+        </div>
+
+        <p><a href="loginregister.php">Back to Login</a></p>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
